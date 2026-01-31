@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="/server/base.css"/>
+    <link rel="stylesheet" href="/server/login-register.css">
+    <title>Connexion</title>
+</head>
+<body>
+
+<header>
+    <span></span>
+</header>
+<nav></nav>
+<main>
+    <div class="image-container"></div>
+    <div class="form-connexion">
+        <span class="titre">Connexion Tenezus Welearn</span>
+        <form method="post" action="http://127.0.0.1:9000/connexion">
+            <label>Email</label><br>
+            <input type="email" name="email"><br>
+            <label>Mot de passe</label><br>
+            <input type="password" name="password"><br>
+            <input type="submit" value="Se connecter" class="submit-btn"><br>
+            <a href="/register">Vous n'avez pas de compte? Inscrivez-vous ici</a>
+        </form>
+    </div>
+</main>
+<footer></footer>
+
+</body>
+</html>

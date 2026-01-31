@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Mon Jeu Godot</title>
+  <style>
+    body {
+      background: black;
+      color: white;
+      text-align: center;
+      font-family: sans-serif;
+    }
+   
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Mini Runner 3D</h1>
+
+  <div id="game-container"></div>
+  <a>Retourner a </a>
+
+  <button onclick="goplay()">Play / Jouer</button>
+    
+  <script >
+    function goplay() {
+      window.location.href = "game/game.html";
+    }
+  </script>
+</body>
+</html>

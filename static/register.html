@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="/server/base.css"/>
+    <link rel="stylesheet" href="/server/login-register.css">
+    <title>Inscription</title>
+</head>
+<body>
+
+<header></header>
+<nav></nav>
+<main>
+    <div class="image-container"></div>
+
+    <div class="form-inscription">
+        <span class="titre">Inscription Tenezus Welearn</span>
+        <form method="post" action="http://127.0.0.1:9000/inscription">
+            <label>Nom</label><br>
+            <input type="text" name="nom" required><br>
+            <label>Prenom</label><br>
+            <input type="text" name="prenom" required><br>
+            <label>Email</label><br>
+            <input type="email" name="email" required><br>
+            <label>Mot de passe</label><br>
+            <input type="password" name="password" required><br>
+            <label>Confirmez le mot de passe</label><br>
+            <input type="password" name="confirm_password" required><br>
+            <input type="submit" value="S'inscrire" class="submit-btn"><br>
+            <a href="/login">Avez vous deja un compte? Connectez vous ici</a>
+        </form>
+    </div>
+</main>
+<footer></footer>
+
+</body>
+</html>

@@ -1,0 +1,9 @@
+:root{
+    --primary: #f8f9fb;
+}
+body{
+    font-family: system-ui, sans-serif;
+    background: var(--primary);
+    margin: 0;
+    padding: 0;
+}

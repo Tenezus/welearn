@@ -1,0 +1,25 @@
+header{
+    background: #000000;
+    color: #ffffff;
+    nav{
+        width: 100vw;
+        display: flex;
+        justify-content: space-between;
+    }
+}
+.mini-menu{
+    display: flex;
+}
+
+
+
+main{
+    width: 100%;
+    display: flex;
+}
+
+
+footer{
+    background-color: #000000;
+    color: #ffffff;
+}

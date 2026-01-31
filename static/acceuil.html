@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>welearn</title>
+    <link rel="stylesheet" href="/server/base.css"/>
+    <link rel="stylesheet" href="/server/acceuil.css"/>
+    <link rel="icon" href="/images/education.png">
+    <style>
+        .categories-div :hover{
+            border: 0.5rem solid;
+            background: lightgray;
+        }
+    </style>
+</head>
+<body>
+<header style="height: 10vh;">
+    <nav style="align-items: center;">
+        <div style="padding: 2vh;">
+            <a href="/acceuil" class="tenezus-name" style="text-decoration: none; font-size: 2rem; color: #ffffff">Tenezus Welearn</a>
+        </div>
+        <div style="display: flex; align-items: center; gap: 1rem; background: #262626; padding: 0.5rem; border-radius: 1.5rem">
+            <a href="/acceuil" style="text-decoration: none; color: #ffffff; font-size: 1.5rem;">Catalogue</a>
+            <img alt="search" src="images/search.png" width="32" height="32"/>
+        </div>
+        <div class="mini-menu" style="display: flex; align-items: center; gap: 1rem">
+            <a>Mes cours</a>
+            <div style="display: flex; align-items: center">
+                <span>Jour{{.jour}}</span>
+                <img alt="fire" src="images/fire.png" width="32" height="32"/>
+            </div>
+            <div style="margin-right: 1rem; align-items: center; display: flex">
+                <span>user:{{.jour}}</span>
+                <img alt="fire" src="images/user.png" width="32" height="32"/>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main style="height: 80vh">
+    <section class="contenu" style="width: 80vw; padding: 2rem; overflow-y: scroll">
+        <div>
+
+            <span style="font-size: 3rem; font-family: 'Courier New', Courier, monospace">
+                Que voulez-vous apprendre?
+            </span>
+            <br/><br/>
+            <span style="font-size: 2rem;">Choisissez dans notre catalogue les cours qui definissent au mieux vos interets.</span>
+
+        </div>
+
+<!--        Categorie des cours -->
+
+        <div class="Categories" style="margin-top: 2rem; display: flex; gap: 1rem">
+            <div style="border: 0.1rem solid #1e5eff; border-radius: 2rem; padding: 1rem; cursor: pointer; background: #ffffff" onmouseover="this.style.border='0.150rem solid #1e5eff'" onmouseout="this.style.border='0.1rem solid #1e5eff'">Tous les cours</div>
+            <div  style="border: 0.1rem solid darkgray; border-radius: 2rem; padding: 1rem; cursor: pointer;" onmouseover="this.style.border='0.150rem solid darkgray'" onmouseout="this.style.border='0.1rem solid darkgray'"><span>Cyber securite</span></div>
+            <div style="border: 0.1rem solid darkgray; border-radius: 2rem; padding: 1rem; cursor: pointer;" onmouseover="this.style.border='0.150rem solid darkgray'" onmouseout="this.style.border='0.1rem solid darkgray'"><span>Marketing</span></div>
+            <div style="border: 0.1rem solid darkgray; border-radius: 2rem; padding: 1rem; cursor: pointer;" onmouseover="this.style.border='0.150rem solid darkgray'" onmouseout="this.style.border='0.1rem solid darkgray'"><span>Developpement mobile</span></div>
+            <div style="border: 0.1rem solid darkgray; border-radius: 2rem; padding: 1rem; cursor: pointer;" onmouseover="this.style.border='0.150rem solid darkgray'" onmouseout="this.style.border='0.1rem solid darkgray'"><span>Systemes embarques</span></div>
+        </div>
+
+<!--        Affichage des cours proprements dis-->
+
+        <div style="margin-top:2rem; display: grid; grid-template-columns: auto auto auto; gap: 1rem">
+<!--            debut card cours-->
+            <div>
+                <div style="border: 0.1rem solid darkgray; border-bottom: 0; width: 25vw; border-radius: 1rem 1rem 0 0;">
+                    <div style="background: url('/images/goPolice.png') center center no-repeat; height: 20vh; justify-content: end; display: flex; ">
+                        <div style="justify-content: center; align-items: center; background: #ffffff; border-radius: 1rem; backdrop-filter: blur(10px); padding: 0.25rem; height: 5vh; display: flex; margin: 0.2rem;">
+                            <span>4.5</span>
+                            <img src="/images/star.png" width="32" height="32" style="margin-top: 0"/>
+                        </div>
+                    </div>
+                </div>
+                <div style="background: #ffffff; border-radius: 0 0 1rem 1rem; border: 0.1rem solid darkgray; max-width: 25vw; display: flex; flex-direction: column">
+                    <span style="margin: 1rem 1rem 0 1rem; display: flex; font-size: 1.25rem">Introduction a Go(Golang)</span><br/>
+                    <span style="margin: 0 1rem 0 1rem; display: flex">
+                        Découvrez les bases essentielles du langage Go : syntaxe claire, performances élevées et outils modernes pour créer des applications rapides et fiables. Ce cours vous guide pas à pas pour écrire vos premiers programmes et comprendre la logique du langage.
+                    </span>
+                    <div style="display: flex; align-items: end; justify-content: end">
+                        <button style="margin: 0.5rem; text-align: end; background: #1e5eff; border: none; padding: 0.25rem; border-radius: 0.5rem; cursor: pointer; color: #f8f9fb; font-size: 1.25rem" >Enroller</button>
+                    </div>
+                </div>
+            </div>
+<!--            fin card cours-->
+
+            <!--            debut card cours-->
+            <div>
+                <div style="border: 0.1rem solid darkgray; border-bottom: 0; width: 25vw; border-radius: 1rem 1rem 0 0;">
+                    <div style="background: url('/images/cyber.webp') center center no-repeat; height: 20vh; justify-content: end; display: flex; ">
+                        <div style="justify-content: center; align-items: center; background: #ffffff; border-radius: 1rem; backdrop-filter: blur(10px); padding: 0.25rem; height: 5vh; display: flex; margin: 0.2rem;">
+                            <span>4.9</span>
+                            <img src="/images/star.png" width="32" height="32" style="margin-top: 0"/>
+                        </div>
+                    </div>
+                </div>
+                <div style="background: #ffffff; border-radius: 0 0 1rem 1rem; border: 0.1rem solid darkgray; max-width: 25vw; display: flex; flex-direction: column">
+                    <span style="margin: 1rem 1rem 0 1rem; display: flex; font-size: 1.25rem">Introduction a la cyber securite</span><br/>
+                    <span style="margin: 0 1rem 0 1rem; display: flex">
+                        Découvrez les bases essentielles du langage Go : syntaxe claire, performances élevées et outils modernes pour créer des applications rapides et fiables. Ce cours vous guide pas à pas pour écrire vos premiers programmes et comprendre la logique du langage.
+                    </span>
+                    <div style="display: flex; align-items: end; justify-content: end">
+                        <button style="margin: 0.5rem; text-align: end; background: #1e5eff; border: none; padding: 0.25rem; border-radius: 0.5rem; cursor: pointer; color: #f8f9fb; font-size: 1.25rem" >Enroller</button>
+                    </div>
+                </div>
+            </div>
+            <!--            fin card cours-->
+
+            <!--            debut card cours-->
+            <div>
+                <div style="border: 0.1rem solid darkgray; border-bottom: 0; width: 25vw; border-radius: 1rem 1rem 0 0;">
+                    <div style="background: url('/images/marketing.webp') center center no-repeat; height: 20vh; justify-content: end; display: flex; ">
+                        <div style="justify-content: center; align-items: center; background: #ffffff; border-radius: 1rem; backdrop-filter: blur(10px); padding: 0.25rem; height: 5vh; display: flex; margin: 0.2rem;">
+                            <span>3.6</span>
+                            <img src="/images/star.png" width="32" height="32" style="margin-top: 0"/>
+                        </div>
+                    </div>
+                </div>
+                <div style="background: #ffffff; border-radius: 0 0 1rem 1rem; border: 0.1rem solid darkgray; max-width: 25vw; display: flex; flex-direction: column">
+                    <span style="margin: 1rem 1rem 0 1rem; display: flex; font-size: 1.25rem">Introduction au marketing</span><br/>
+                    <span style="margin: 0 1rem 0 1rem; display: flex">
+                        Découvrez les bases essentielles du langage Go : syntaxe claire, performances élevées et outils modernes pour créer des applications rapides et fiables. Ce cours vous guide pas à pas pour écrire vos premiers programmes et comprendre la logique du langage.
+                    </span>
+                    <div style="display: flex; align-items: end; justify-content: end">
+                        <button style="margin: 0.5rem; text-align: end; background: #1e5eff; border: none; padding: 0.25rem; border-radius: 0.5rem; cursor: pointer; color: #f8f9fb; font-size: 1.25rem" >Enroller</button>
+                    </div>
+                </div>
+            </div>
+            <!--            fin card cours-->
+
+            <!--            debut card cours-->
+            <div>
+                <div style="border: 0.1rem solid darkgray; border-bottom: 0; width: 25vw; border-radius: 1rem 1rem 0 0;">
+                    <div style="background: url('/images/dev_mob.webp') center center no-repeat; height: 20vh; justify-content: end; display: flex; ">
+                        <div style="justify-content: center; align-items: center; background: #ffffff; border-radius: 1rem; backdrop-filter: blur(10px); padding: 0.25rem; height: 5vh; display: flex; margin: 0.2rem;">
+                            <span>4.5</span>
+                            <img src="/images/star.png" width="32" height="32" style="margin-top: 0"/>
+                        </div>
+                    </div>
+                </div>
+                <div style="background: #ffffff; border-radius: 0 0 1rem 1rem; border: 0.1rem solid darkgray; max-width: 25vw; display: flex; flex-direction: column">
+                    <span style="margin: 1rem 1rem 0 1rem; display: flex; font-size: 1.25rem">Introduction au developpement mobile</span><br/>
+                    <span style="margin: 0 1rem 0 1rem; display: flex">
+                        Découvrez les bases essentielles du langage Go : syntaxe claire, performances élevées et outils modernes pour créer des applications rapides et fiables. Ce cours vous guide pas à pas pour écrire vos premiers programmes et comprendre la logique du langage.
+                    </span>
+                    <div style="display: flex; align-items: end; justify-content: end">
+                        <button style="margin: 0.5rem; text-align: end; background: #1e5eff; border: none; padding: 0.25rem; border-radius: 0.5rem; cursor: pointer; color: #f8f9fb; font-size: 1.25rem" >Enroller</button>
+                    </div>
+                </div>
+            </div>
+            <!--            fin card cours-->
+
+            <!--            debut card cours-->
+            <div>
+                <div style="border: 0.1rem solid darkgray; border-bottom: 0; width: 25vw; border-radius: 1rem 1rem 0 0;">
+                    <div style="background-size: cover; background: url('/images/embarque.webp') center center no-repeat; height: 20vh; justify-content: end; display: flex; ">
+                        <div style="justify-content: center; align-items: center; background: #ffffff; border-radius: 1rem; backdrop-filter: blur(10px); padding: 0.25rem; height: 5vh; display: flex; margin: 0.2rem;">
+                            <span>4.5</span>
+                            <img src="/images/star.png" width="32" height="32" style="margin-top: 0"/>
+                        </div>
+                    </div>
+                </div>
+                <div style="background: #ffffff; border-radius: 0 0 1rem 1rem; border: 0.1rem solid darkgray; max-width: 25vw; display: flex; flex-direction: column">
+                    <span style="margin: 1rem 1rem 0 1rem; display: flex; font-size: 1.25rem">Introduction aux systemes embarques</span><br/>
+                    <span style="margin: 0 1rem 0 1rem; display: flex">
+                        Découvrez les bases essentielles du langage Go : syntaxe claire, performances élevées et outils modernes pour créer des applications rapides et fiables. Ce cours vous guide pas à pas pour écrire vos premiers programmes et comprendre la logique du langage.
+                    </span>
+                    <div style="display: flex; align-items: end; justify-content: end">
+                        <button style="margin: 0.5rem; text-align: end; background: #1e5eff; border: none; padding: 0.25rem; border-radius: 0.5rem; cursor: pointer; color: #f8f9fb; font-size: 1.25rem" >Enroller</button>
+                    </div>
+                </div>
+            </div>
+            <!--            fin card cours-->
+
+        </div>
+    </section>
+
+<!--    section pour gaming a autre-->
+
+    <section style="width: 20vw; padding: 2rem">
+        <div style="border: 0.25rem solid #1e5eff; border-radius: 2rem; padding: 1rem;">
+            <div>
+                <div style="display: flex; gap: 1rem;">
+                    <div><img alt="user" src="images/user.png" width="64" height="64"/> </div>
+                    <div style="display: flex; flex-direction: column;align-items: center; justify-content: center;">
+                        <div>{{.user_name}}</div>
+                        <div>{{.user_email}}</div>
+                    </div>
+                </div>
+                <div></div>
+            </div>
+            <div>
+                <!--            support client-->
+                <div style="display: flex; align-items: center; gap: 1rem; margin-top: 1rem; cursor: pointer">
+                    <img src="/images/support.png" alt="support client" width="32" height="32"/>
+                    <spa>Support client</spa>
+                </div>
+                <!--            communaute-->
+                <div style="display: flex; align-items: center; gap: 1rem; margin-top: 1rem; cursor: pointer">
+                    <img src="/images/chat.png" alt="communaute" width="32" height="32"/>
+                    <span>Communaute</span>
+                </div>
+                <!--            jeux-->
+                <div style="margin-top: 1rem;">
+                    <a href="/game" style="text-decoration: none; color: black; display: flex; align-items: center; gap: 1rem">
+                        <img src="/images/game.png" alt="jeux" width="32" height="32"/>
+                        <span>Jeu</span>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer style="height: 10vh; display: flex; justify-content: center; align-items: center">
+    Tenezus Software Solution &copy; 2025-bases de donnees avancees, tous droits reserves.
+</footer>
+
+</body>
+</html>
